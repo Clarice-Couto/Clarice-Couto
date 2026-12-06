@@ -1,6 +1,7 @@
 # Olá, eu sou a Clarice 💙
 
-**Dados · Automação · IA aplicada**
+**Dados · Automação · IA**
+
 Assistente de Transformação Digital na Unilever | Análise e Desenvolvimento de Sistemas (Senac)
 
 Profissional com foco em **dados e automação**: BI, análise de dados, Python, VBA e agentes de IA para transformar dados brutos em decisões e tirar o trabalho repetitivo do caminho.
